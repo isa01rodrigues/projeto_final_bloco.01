@@ -3,31 +3,74 @@ package vilot;
 import java.util.Scanner;
 
 import vilot.model.produt;
+import vilot.model.produtoCamiseta;
+import vilot.model.produtoJaqueta;
 
 public class Menu {
 
 	public static void main(String[] args) {
 		Scanner leia = new Scanner(System.in);
-		
-		produt p1 = new produt("Camiseta 200", "Verão", "P", "Azul", 50 , 100);
-		
+
+		produt p1 = new produt("Camiseta 200", "Verão", "P", "Azul", 50, 100);
+
 		p1.visualizar();
-		
+
 		p1.setNomeProduto("Camisete 200");
 		p1.setCategoria("Verão");
 		p1.setTamanho("P");
 		p1.setCor("Azul");
 		p1.setPreco(50);
 		p1.setQuantidadeEstoque(100);
-		
+
 		//
 		p1.removerEstoque(50);
 		p1.visualizar();
-		
+
 		//
 		p1.adicionarEstoque(30);
 		p1.visualizar();
+
+		///
+		produtoCamiseta p2 = new produtoCamiseta("AllBcl", "Primavera", "G", "VERDE E AMARELO", 120, 200, "VILOT");
+
+		p2.visualizar();
+
+		p2.setNomeProduto("AllBcl");
+		p2.setCategoria("Primavera");
+		p2.setTamanho("G");
+		p2.setCor("VERDE E AMARELO");
+		p2.setPreco(120);
+		p2.setQuantidadeEstoque(200);
 		
+
+		//
+		p2.removerEstoque(50);
+		p2.visualizar();
+
+		//
+		p2.adicionarEstoque(30);
+		p2.visualizar();
+		
+		//
+		produtoJaqueta p3 = new produtoJaqueta("Panter", "Meia estação", "M", "Preto", 320, 10, "Couro");
+
+		p3.visualizar();
+
+		p3.setNomeProduto("Panter");
+		p3.setCategoria("Meia estação");
+		p3.setTamanho("M");
+		p3.setCor("Preto");
+		p3.setPreco(320);
+		p3.setQuantidadeEstoque(10);
+		
+
+		//
+		p3.removerEstoque(50);
+		p3.visualizar();
+
+		//
+		p3.adicionarEstoque(30);
+		p3.visualizar();
 
 		int opcao;
 		while (true) {
