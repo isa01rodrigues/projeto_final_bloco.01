@@ -1,6 +1,6 @@
 package vilot.model;
 
-public class produt {
+public  abstract class produt {
 
 	
 	public String nomeProduto;
