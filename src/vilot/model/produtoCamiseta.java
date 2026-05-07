@@ -24,4 +24,7 @@ public class produtoCamiseta extends produt {
 	        super.visualizar();
 	        System.out.println("Tipo: Camiseta:  " + this.produtoCamiseta);
 	    }
+	    
+	    
+	    
 }
