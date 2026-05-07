@@ -2,15 +2,37 @@ package vilot;
 
 import java.util.Scanner;
 
+import vilot.model.produt;
+
 public class Menu {
 
 	public static void main(String[] args) {
-Scanner leia = new Scanner(System.in);
+		Scanner leia = new Scanner(System.in);
 		
+		produt p1 = new produt("Camiseta 200", "Verão", "P", "Azul", 50 , 100);
+		
+		p1.visualizar();
+		
+		p1.setNomeProduto("Camisete 200");
+		p1.setCategoria("Verão");
+		p1.setTamanho("P");
+		p1.setCor("Azul");
+		p1.setPreco(50);
+		p1.setQuantidadeEstoque(100);
+		
+		//
+		p1.removerEstoque(50);
+		p1.visualizar();
+		
+		//
+		p1.adicionarEstoque(30);
+		p1.visualizar();
+		
+
 		int opcao;
 		while (true) {
 			System.out.println("*****************************************************");
-			System.out.println("                     VILOT STORE                     ");
+			System.out.println("                     VILOT STORE *-                     ");
 			System.out.println("*****************************************************");
 			System.out.println("                                                     ");
 			System.out.println("              E-COMMERCE DE ROUPAS                   ");
@@ -34,7 +56,7 @@ Scanner leia = new Scanner(System.in);
 			if (opcao == 0) {
 				System.out.println("\n Seja Bem-Vindo(a) a sua Loja!");
 				sobre();
-                leia.close();
+				leia.close();
 				System.exit(0);
 			}
 			switch (opcao) {
@@ -71,8 +93,7 @@ Scanner leia = new Scanner(System.in);
 			}
 		}
 	}
-  
-	
+
 	public static void sobre() {
 		System.out.println("\n*********************************************************");
 		System.out.println("Projeto Desenvolvido por: Isabella ");
@@ -80,7 +101,4 @@ Scanner leia = new Scanner(System.in);
 		System.out.println("*********************************************************");
 	}
 
-
-	}
-
-
+}
